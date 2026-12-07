@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 348" width="900" height="348" role="img" aria-label="Antigravity CLI HUD terminal preview showing active turn and high-pressure approval states">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 11.5px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #94a3b8; }
+      .tag { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; fill: #64748b; }
+      .fg { fill: #e2e8f0; }
+      .bold { font-weight: 700; }
+      .muted { fill: #64748b; }
+      .sep { fill: #475569; }
+      .accent { fill: #38bdf8; }
+      .brand { fill: #60a5fa; }
+      .ok { fill: #4ade80; }
+      .warn { fill: #facc15; }
+      .high { fill: #fb923c; }
+      .crit { fill: #f87171; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="347" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <path d="M1 12 A11 11 0 0 1 12 1 L888 1 A11 11 0 0 1 899 12 L899 34 L1 34 Z" fill="#1e293b"/>
+  <line x1="1" y1="34.5" x2="899" y2="34.5" stroke="#334155" stroke-width="1"/>
+
+  <circle cx="20" cy="17.5" r="5" fill="#ef4444"/>
+  <circle cx="37" cy="17.5" r="5" fill="#f59e0b"/>
+  <circle cx="54" cy="17.5" r="5" fill="#22c55e"/>
+  <text x="450" y="21.5" text-anchor="middle" class="title">[! Approve?] · AntigravityCLIHUD · Gemini 2.5 Pro · 93% · +2Q</text>
+
+  <text x="22" y="58" class="tag">COMPACT · ACTIVE TURN</text>
+
+  <text x="22" y="81" class="mono" xml:space="preserve"><tspan class="ok">● Tool Use(run_command)</tspan><tspan class="sep"> │ </tspan><tspan class="fg bold">Claude Sonnet 4.5 High</tspan><tspan class="fg">  Antigravity… </tspan><tspan class="accent">⎇ feat/hud-layout</tspan><tspan class="warn">*</tspan><tspan class="sep"> │ </tspan><tspan class="brand">Anthropic · Pro</tspan></text>
+  <text x="22" y="102" class="mono" xml:space="preserve"><tspan class="accent">⚡</tspan><tspan class="fg"> 46.8 tok/s Eff</tspan><tspan class="sep"> │ </tspan><tspan class="muted">In </tspan><tspan class="fg">18.4K  </tspan><tspan class="muted">Out </tspan><tspan class="fg">1.2K  </tspan><tspan class="muted">CacheHit </tspan><tspan class="ok">78%</tspan></text>
+  <text x="22" y="123" class="mono" xml:space="preserve"><tspan class="muted">Context </tspan><tspan class="fg">104K/200K </tspan><tspan class="muted">[</tspan><tspan class="ok">█████</tspan><tspan class="muted">░░░░░] </tspan><tspan class="ok">52.1%</tspan><tspan class="sep"> │ </tspan><tspan class="muted">Task </tspan><tspan class="fg">01:24  </tspan><tspan class="muted">Session </tspan><tspan class="fg">23:45</tspan></text>
+  <text x="22" y="144" class="mono" xml:space="preserve"><tspan class="muted">Claude/GPT 5h [</tspan><tspan class="ok">██████</tspan><tspan class="muted">░░] </tspan><tspan class="ok">74% left</tspan><tspan class="muted"> ↻ 2h50m</tspan><tspan class="sep"> │ </tspan><tspan class="muted">Weekly [</tspan><tspan class="ok">█████</tspan><tspan class="muted">░░░] </tspan><tspan class="ok">62% left</tspan><tspan class="muted"> ↻ 3d02h</tspan><tspan class="sep"> │ </tspan><tspan class="muted">+1</tspan></text>
+  <text x="22" y="165" class="mono" xml:space="preserve"><tspan class="muted">Tools </tspan><tspan class="fg">14  </tspan><tspan class="muted">Agents </tspan><tspan class="fg">2(1run)  </tspan><tspan class="muted">MCP </tspan><tspan class="fg">3  </tspan><tspan class="muted">BgTasks </tspan><tspan class="accent">1</tspan><tspan class="sep"> │ </tspan><tspan class="muted">Est. Cost </tspan><tspan class="fg">$1.86</tspan></text>
+
+  <line x1="22" y1="187" x2="878" y2="187" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="22" y="211" class="tag">COMPACT · APPROVAL &amp; QUOTA ALERT</text>
+
+  <text x="22" y="234" class="mono" xml:space="preserve"><tspan class="crit bold">⚠ Approve?(execute_sql)</tspan><tspan class="sep"> │ </tspan><tspan class="fg bold">Gemini 2.5 Pro XHigh</tspan><tspan class="fg">  Antigravity… </tspan><tspan class="accent">⎇ @hotfix/inc-948</tspan><tspan class="warn">*</tspan><tspan class="sep"> │ </tspan><tspan class="brand">Google AI Ultra</tspan></text>
+  <text x="22" y="255" class="mono" xml:space="preserve"><tspan class="accent">⚡</tspan><tspan class="fg"> 88.4 tok/s  </tspan><tspan class="muted">TTFT </tspan><tspan class="accent">420ms</tspan><tspan class="sep"> │ </tspan><tspan class="muted">In </tspan><tspan class="fg">48.2K  </tspan><tspan class="muted">Out </tspan><tspan class="fg">1.8K  </tspan><tspan class="muted">CacheHit </tspan><tspan class="fg">42%</tspan></text>
+  <text x="22" y="276" class="mono" xml:space="preserve"><tspan class="muted">Context </tspan><tspan class="fg">238K/256K </tspan><tspan class="muted">[</tspan><tspan class="high">█████████</tspan><tspan class="muted">░] </tspan><tspan class="high">93.1% ⚠ </tspan><tspan class="warn">&gt;200K</tspan><tspan class="sep"> │ </tspan><tspan class="muted">Task </tspan><tspan class="fg">03:14  </tspan><tspan class="muted">Session </tspan><tspan class="fg">01:25:24</tspan></text>
+  <text x="22" y="297" class="mono" xml:space="preserve"><tspan class="muted">Google 5h [</tspan><tspan class="crit">█</tspan><tspan class="muted">░░░░░░░] </tspan><tspan class="crit">4% left ⚠</tspan><tspan class="muted"> ↻ 39m</tspan><tspan class="sep"> │ </tspan><tspan class="muted">Claude/GPT 5h </tspan><tspan class="crit bold">✕ Exhausted</tspan><tspan class="muted"> ↻ 1h25m</tspan><tspan class="sep"> │ </tspan><tspan class="muted">+2  (cached 3m)</tspan></text>
+  <text x="22" y="318" class="mono" xml:space="preserve"><tspan class="muted">Tools </tspan><tspan class="fg">37  </tspan><tspan class="crit bold">✕ Errors 3  </tspan><tspan class="warn">⚠ Queued 2  </tspan><tspan class="muted">Agents </tspan><tspan class="fg">4(2run)  </tspan><tspan class="muted">MCP </tspan><tspan class="fg">4</tspan><tspan class="sep"> │ </tspan><tspan class="muted">Est. Cost </tspan><tspan class="fg">$3.18</tspan></text>
+</svg>

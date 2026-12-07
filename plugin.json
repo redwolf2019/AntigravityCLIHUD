@@ -1,0 +1,6 @@
+{
+  "name": "agy-observability-hud",
+  "version": "1.0.0",
+  "description": "Real-time observability HUD for Antigravity CLI",
+  "logo": "assets/logo.svg"
+}

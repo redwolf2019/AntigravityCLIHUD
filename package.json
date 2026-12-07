@@ -1,0 +1,40 @@
+{
+  "name": "agy-observability-hud",
+  "version": "1.0.0",
+  "description": "Production real-time observability HUD plugin for Antigravity CLI (agy)",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/redwolf2019/AntigravityCLIHUD.git"
+  },
+  "homepage": "https://github.com/redwolf2019/AntigravityCLIHUD#readme",
+  "bugs": {
+    "url": "https://github.com/redwolf2019/AntigravityCLIHUD/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "agy",
+    "cli",
+    "hud",
+    "statusline",
+    "observability",
+    "terminal"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "agy-observability-hud": "./bin/agy-observability-hud.mjs"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/tests/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "typescript": "7.0.2"
+  }
+}

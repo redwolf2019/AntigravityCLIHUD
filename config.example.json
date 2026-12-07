@@ -1,0 +1,48 @@
+{
+  "mode": "compact",
+  "language": "en",
+  "theme": "auto",
+  "glyphs": "auto",
+  "sections": {
+    "model": true,
+    "provider": true,
+    "effort": true,
+    "planTier": true,
+    "git": true,
+    "cwd": true,
+    "sessionId": false,
+    "tokens": true,
+    "speed": true,
+    "ttft": true,
+    "context": true,
+    "timings": true,
+    "quota": true,
+    "tools": true,
+    "agents": true,
+    "mcp": true,
+    "tasks": true,
+    "cost": true
+  },
+  "thresholds": {
+    "contextWarnPct": 70,
+    "contextHighPct": 85,
+    "contextCritPct": 95,
+    "quotaWarnPct": 20,
+    "quotaCritPct": 5
+  },
+  "speedWindowSize": 5,
+  "cache": {
+    "quotaTtlSeconds": 300,
+    "pricingTtlSeconds": 604800,
+    "gitTtlSeconds": 3,
+    "mcpTtlSeconds": 30,
+    "sessionRetentionDays": 7,
+    "maxTranscriptReadBytes": 262144
+  },
+  "privacy": {
+    "showEmail": false,
+    "hideAccountTier": false
+  },
+  "customPricing": {},
+  "debug": false
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-test/
+coverage/
+*.tsbuildinfo
+.DS_Store
+*.zip
+.impeccable/
+.idea/
+.vscode/
+.env
+.env.*
+*.swp
+*.swo
